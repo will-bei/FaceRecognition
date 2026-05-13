@@ -1,0 +1,17 @@
+# Environments
+tinym_env/
+venv/
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# PyInstaller artifacts
+build/
+dist/
+*.spec
+
+# Large Model Files (Optional)
+# If your .h5 file is >100MB, GitHub might reject it.
+# face_model.h5
