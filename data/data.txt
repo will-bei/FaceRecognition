@@ -1,0 +1,1 @@
+lfw-funneled.tgz, pairs.txt, pairsDevTest.txt, and pairsDevTrain.txt here
